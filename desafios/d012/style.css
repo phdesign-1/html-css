@@ -1,11 +1,26 @@
 @charset "UTF-8";
 
+
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&family=Sriracha&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Sriracha&display=swap');
+
+
+:root{
+    --fonte1: Verdana, Geneva, Tahoma, sans-serif;
+    --fonte2: "Passion One", sans-serif;
+    --fonte3: "Sriracha", cursive;
+}
+
 *{
     margin: 0px;
     padding: 0px;
+    font-size: 1em;
 }
 
 html, body{
+    font-family: var(--fonte1);
     min-height: 100vh;
     background-color: darkgray;
 }
@@ -17,8 +32,12 @@ header{
 }
 
 header > h1{
+    font-family: var(--fonte2);
+    font-size: 3em;
     padding-top: 50px;
     font-variant: small-caps;
+    font-size: 10vw;
+    
 }
 
 header > p{
@@ -42,6 +61,8 @@ footer{
 }
 
 section{
+    font-family: var(--fonte3);
+    font-size: 3.5vw;
     padding-bottom: 10vh;
     padding-top: 10vh;
     line-height: 2em;
@@ -49,6 +70,7 @@ section{
 }
 
 section.imagem > p{
+    display: inline-block;
     width: 400px;
     background-color: rgba(0, 0, 0, 0.244);
     color: white;
