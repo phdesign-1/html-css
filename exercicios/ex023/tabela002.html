@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela grande</title>
+    <style>
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        h1{
+            display: inline-block;
+            width: 460px;
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+
+        }
+
+        table{
+            width: 500px;
+            border-collapse: collapse;
+            margin: auto;
+        }
+
+        td, th{
+            border: 1px solid black;
+            padding: 10px;
+            
+        }
+
+        thead{
+            color: white;
+            background-color: gray;
+        }
+
+        tfoot{
+            color: white;
+            background-color: gray;
+        }
+
+        td.num{
+            text-align: right;
+        }
+
+        caption{
+            font-size: 1.5em;
+            font-weight: bold;
+            padding: 10px;
+            background-color: lightgray;
+        }
+
+        th.pop{
+            width: 100px;
+        }
+
+        tbody > tr:nth-child(even){
+            background-color: rgb(224, 233, 242);
+        }
+
+        thead > tr > th{
+            position: sticky;
+            top: -1px;
+            background-color: gray;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <h1>Uso de tabelas grandes</h1>
+
+    <table>
+        <caption>População por estado brasileiro</caption>
+        <thead>
+            <tr>
+                <th scope="col">Estado</th>
+                <th scope="col" class="pop">População</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>São Paulo</td>
+                <td class="num">300 340 200</td>
+            </tr>
+            <tr>
+                <td>Minas Gerais</td>
+                <td class="num">400 400 500</td>
+            </tr>
+            <tr>
+                <td>Rio de Janeiro</td>
+                <td class="num">500 600 700</td>
+            </tr>
+            <tr>
+                <td>Pernambuco</td>
+                <td class="num">800 900 400</td>
+            </tr>
+            <tr>
+                <td>Bahia</td>
+                <td class="num">200 500 400</td>
+            </tr>
+            <tr>
+                <td>Amazonas</td>
+                <td class="num">300 400 300</td>
+            </tr>
+            <tr>
+                <td>Rio Grande do Norte</td>
+                <td class="num">400 600 700</td>
+            </tr>
+            <tr>
+                <td>Piauí</td>
+                <td class="num">400 500 600</td>
+            </tr>
+            <tr>
+                <td>Paraíba</td>
+                <td class="num">300 500 500</td>
+            </tr>
+            <tr>
+                <td>Piauí</td>
+                <td class="num">400 500 600</td>
+            </tr>
+            <tr>
+                <td>Paraíba</td>
+                <td class="num">300 500 500</td>
+            </tr>
+            <tr>
+                <td>Piauí</td>
+                <td class="num">400 500 600</td>
+            </tr>
+            <tr>
+                <td>Paraíba</td>
+                <td class="num">300 500 500</td>
+            </tr>
+        </tbody>
+        
+        <tr>
+            <td>Piauí</td>
+            <td class="num">400 500 600</td>
+        </tr>
+        <tr>
+            <td>Paraíba</td>
+            <td class="num">300 500 500</td>
+        </tr>
+        <tr>
+            <td>Piauí</td>
+            <td class="num">400 500 600</td>
+        </tr>
+        <tr>
+            <td>Paraíba</td>
+            <td class="num">300 500 500</td>
+        </tr>
+        <tr>
+            <td>Piauí</td>
+            <td class="num">400 500 600</td>
+        </tr>
+        <tr>
+            <td>Paraíba</td>
+            <td class="num">300 500 500</td>
+        </tr>
+        <tr>
+            <td>Piauí</td>
+            <td class="num">400 500 600</td>
+        </tr>
+        <tr>
+            <td>Paraíba</td>
+            <td class="num">300 500 500</td>
+        </tr>
+        <tr>
+            <td>Piauí</td>
+            <td class="num">400 500 600</td>
+        </tr>
+        <tr>
+            <td>Paraíba</td>
+            <td class="num">300 500 500</td>
+        </tr>
+        <tr>
+            <td>Piauí</td>
+            <td class="num">400 500 600</td>
+        </tr>
+        <tr>
+            <td>Paraíba</td>
+            <td class="num">300 500 500</td>
+        </tr>
+        <tr>
+            <td>Piauí</td>
+            <td class="num">400 500 600</td>
+        </tr>
+        <tr>
+            <td>Paraíba</td>
+            <td class="num">300 500 500</td>
+        </tr>
+        <tfoot>
+            <tr>
+                <th scope="row">Total de habitantes</th>
+                <td class="num">00000000</td>
+            </tr>
+        </tfoot>
+
+    </table>
+
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quaerat optio nobis impedit amet enim error expedita consequatur, ullam neque voluptatem, recusandae totam obcaecati perferendis natus magni officia ipsa suscipit reprehenderit.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quaerat optio nobis impedit amet enim error expedita consequatur, ullam neque voluptatem, recusandae totam obcaecati perferendis natus magni officia ipsa suscipit reprehenderit.</p>
+    
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quaerat optio nobis impedit amet enim error expedita consequatur, ullam neque voluptatem, recusandae totam obcaecati perferendis natus magni officia ipsa suscipit reprehenderit.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quaerat optio nobis impedit amet enim error expedita consequatur, ullam neque voluptatem, recusandae totam obcaecati perferendis natus magni officia ipsa suscipit reprehenderit.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quaerat optio nobis impedit amet enim error expedita consequatur, ullam neque voluptatem, recusandae totam obcaecati perferendis natus magni officia ipsa suscipit reprehenderit.</p>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quaerat optio nobis impedit amet enim error expedita consequatur, ullam neque voluptatem, recusandae totam obcaecati perferendis natus magni officia ipsa suscipit reprehenderit. Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus tempora, impedit error temporibus dolores commodi nisi iusto alias nam vel optio, quaerat voluptatum, velit tenetur dolore necessitatibus esse odio. Voluptates? Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias tenetur autem accusantium! Esse ea deserunt ab, assumenda voluptates suscipit, impedit incidunt est magnam perferendis unde sapiente deleniti quae corrupti laborum? Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eveniet nam ipsam voluptatibus reiciendis aliquid ipsum id. Vel ducimus odit ullam asperiores, impedit eaque alias rerum at. Perferendis sint error nihil.</p>
+</body>
+</html>
